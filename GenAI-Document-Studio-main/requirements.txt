@@ -1,0 +1,8 @@
+streamlit
+openai
+langsmith
+langchain-core
+python-dotenv
+pypdf
+watchdog
+tiktoken

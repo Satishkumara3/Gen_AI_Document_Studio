@@ -1,5 +1,9 @@
 # GenAI Document Studio
 
+## 🚀 Live Demo
+
+🔗 https://genaidocumentstudio-bygo92pzclkr9ewqu42vqu.streamlit.app
+
 GenAI Document Studio is a modern document question answering application built with Streamlit, OpenRouter, and LangSmith. It allows users to upload documents, process them using multiple chunking strategies, retrieve relevant context from indexed content, and ask grounded follow up questions through a polished AI workspace.
 
 ## Project Summary
